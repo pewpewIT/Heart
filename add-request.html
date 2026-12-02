@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Post a blood request with hospital, city, blood type and contact details.">
+    <title>Post a Blood Request | Heart</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A9%B8%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="index.html">🩸 Heart <span class="tagline">Donate Blood, Save Lives</span></a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="hospitals.html">Hospitals</a></li>
+                    <li><a href="add-request.html" class="active" aria-current="page">Post a Request</a></li>
+                    <li><a href="eligibility.html">Can I Donate?</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-intro">
+            <h1>Post a Blood Request</h1>
+            <p>Enter the hospital details, required blood type, and contact information.</p>
+        </section>
+
+        <section class="section">
+            <div class="form-layout">
+                <div class="form-box">
+                    <form action="#" method="get" data-demo-form data-success="Thank you! Your blood request form is valid. (This is a front-end demo, so nothing is sent.)">
+
+                        <label for="hospital">Hospital Name</label>
+                        <input type="text" id="hospital" name="hospital" placeholder="Enter hospital name" required minlength="2">
+
+                        <label for="city">City</label>
+                        <select id="city" name="city" required>
+                            <option value="">Select City</option>
+                            <option>Riyadh</option>
+                            <option>Jeddah</option>
+                            <option>Makkah</option>
+                            <option>Madinah</option>
+                            <option>Dammam</option>
+                            <option>Abha</option>
+                        </select>
+
+                        <label for="blood">Blood Type</label>
+                        <select id="blood" name="blood" required>
+                            <option value="">Select Blood Type</option>
+                            <option>A+</option>
+                            <option>A-</option>
+                            <option>B+</option>
+                            <option>B-</option>
+                            <option>AB+</option>
+                            <option>AB-</option>
+                            <option>O+</option>
+                            <option>O-</option>
+                        </select>
+
+                        <label for="units">Units Needed</label>
+                        <input type="number" id="units" name="units" min="1" max="10" value="1" required>
+
+                        <fieldset>
+                            <legend>Urgency</legend>
+                            <label class="inline" for="urg-normal"><input type="radio" id="urg-normal" name="urgency" value="normal" required> Normal</label>
+                            <label class="inline" for="urg-urgent"><input type="radio" id="urg-urgent" name="urgency" value="urgent"> Urgent</label>
+                            <label class="inline" for="urg-critical"><input type="radio" id="urg-critical" name="urgency" value="critical"> Critical</label>
+                        </fieldset>
+
+                        <label for="needed-by">Needed By</label>
+                        <input type="date" id="needed-by" name="needed-by" required>
+
+                        <label for="phone">Contact Phone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="05xxxxxxxx" pattern="05[0-9]{8}"
+                               title="Enter a Saudi mobile number: 05 followed by 8 digits" required>
+
+                        <label for="email">Contact Email (optional)</label>
+                        <input type="email" id="email" name="email" placeholder="name@example.com">
+
+                        <label for="notes">Additional Notes</label>
+                        <textarea id="notes" name="notes" rows="4" placeholder="Write any helpful details"></textarea>
+
+                        <label class="inline check" for="agree">
+                            <input type="checkbox" id="agree" name="agree" required>
+                            I confirm that the information above is correct.
+                        </label>
+
+                        <button type="submit" class="btn">Submit Request</button>
+                        <p class="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+
+                <aside class="side-box">
+                    <h2>Tips for a Good Request</h2>
+                    <ul class="check-list">
+                        <li>Double-check the blood type before posting.</li>
+                        <li>Use a phone number that is answered quickly.</li>
+                        <li>Mention the hospital department or ward in the notes.</li>
+                        <li>Choose the urgency level honestly.</li>
+                    </ul>
+                    <p class="note">Forms on this site demonstrate HTML validation only. No data is sent or stored.</p>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>&copy; 2026 Heart | Every Drop Makes a Difference ❤️</p>
+            <ul class="footer-links">
+                <li><a href="#top">Back to top ↑</a></li>
+                <li><a href="https://www.moh.gov.sa" target="_blank" rel="noopener">Saudi Ministry of Health ↗</a></li>
+            </ul>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
